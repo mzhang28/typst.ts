@@ -577,6 +577,7 @@ export interface TypstRenderer extends TypstSvgRenderer {
 
 const gRendererModule = (module: typeof typst) =>
   new LazyWasmModule(async (bin?: any) => {
+    // @ts-ignore
     return await module.default(bin);
   });
 

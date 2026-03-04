@@ -503,6 +503,7 @@ fn write_frame(w: &mut Writer, frame: &HtmlFrame) {
         &frame.inner,
         frame.text_size,
         frame.id.as_deref(),
+        None,
         &frame.link_points,
         w.introspector,
     );

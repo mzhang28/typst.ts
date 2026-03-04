@@ -447,6 +447,7 @@ export interface TypstCompiler {
 
 const gCompilerModule = (module: typeof typst) =>
   new LazyWasmModule(async (bin?: any) => {
+    // @ts-ignore
     return await module.default(bin);
   });
 
